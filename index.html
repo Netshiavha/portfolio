@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/ccbb52687b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+   <div id="header">
+    <div class="container">
+        <nav>
+            <img src="images/logo_1.png" alt="Logo" class="logo">
+            <ul id ="MenuItems">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <i class="fa-solid fa-xmark" onclick="closeMenu()"></i>
+            </ul>
+            <i class="fa-solid fa-bars" onclick="openMenu()"></i>
+        </nav>
+       <div class="header-text">
+        <p>Web development and design.</p>
+        <h1>Hi , i am <span>Frank </span> <br> from SA</h1>
+
+       </div>
+    </div>
+    <!-- -------------------------------------about section--------------------------------- -->
+
+</div>
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/user.png" >
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam scelerisque aliquam odio et faucibus. Nulla rhoncus feugiat eros quis consectetur.</p>
+                 <div class="tab-titles">
+                     <p class="tab-links active-links" onclick="opentab('Experience')">Experience</p>
+                     <p class="tab-links" onclick="opentab('Skills')">Skills</p>
+                     <p class="tab-links" onclick="opentab('Projects')">Projects</p>
+                     <p class="tab-links" onclick="opentab('Education')">Education</p>
+                 </div>
+                 <div class="tab-contents active-tab" id="Experience">
+                    <ul>
+                        <li><span>UI/UX </span><br>designing web/app interfaces</li>
+                        <li><span>Web development </span><br>web app development</li>
+                        <li><span>App development </span><br>Building android/ios apps</li>
+                        <li><span>matillion ETL</span><br>ETL processes and data integration</li>
+                    </ul>
+                 </div>
+
+                 <div class="tab-contents" id="Skills">
+                    <ul>
+                        <li><span>UI/UX_1 </span><br>designing web/app interfaces</li>
+                        <li><span>Web development </span><br>web app development</li>
+                        <li><span>App development </span><br>Building android/ios apps</li>
+                        <li><span>matillion ETL</span><br>ETL processes and data integration</li>
+                    </ul>
+                 </div>
+                    <div class="tab-contents" id="Projects">
+                        <ul>
+                            <li><span>UI/UX_2 </span><br>designing web/app interfaces</li>
+                            <li><span>Web development </span><br>web app development</li>
+                            <li><span>App development </span><br>Building android/ios apps</li>
+                            <li><span>matillion ETL</span><br>ETL processes and data integration</li>
+                        </ul>
+                        </div>
+
+                        <div class="tab-contents" id="Education">
+                    <ul>
+                        <li><span>UI/UX_3 </span><br>designing web/app interfaces</li>
+                        <li><span>Web development </span><br>web app development</li>
+                        <li><span>App development </span><br>Building android/ios apps</li>
+                        <li><span>matillion ETL</span><br>ETL processes and data integration</li>
+                    </ul>
+
+
+                 </div>
+                </div>
+               </div>
+        </div>
+   </div>
+
+<!-- ------------------------------service ------------------------------------ -->
+
+
+<div id="services">
+    <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="service-list">
+            <div> 
+                <i class="fa-solid fa-code"></i>
+                <h2>Web Design</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam scelerisque aliquam odio et faucibus. Nulla rhoncus feugiat eros quis consectetur.</p>
+                <a href="">Learn More</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-crop-simple"></i>
+                <h2>App Design</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam scelerisque aliquam odio et faucibus. Nulla rhoncus feugiat eros quis consectetur.</p>
+                <a href="">Learn More</a>
+            </div>
+
+            <div>
+                <i class="fa-brands fa-app-store"></i>
+                <h2>UX Design</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam scelerisque aliquam odio et faucibus. Nulla rhoncus feugiat eros quis consectetur.</p>
+                <a href="">Learn More</a>
+            </div>
+
+        </div>
+    </div>
+</div>
+<!-- ----------------------------------------protfolio section--------------------------------- -->
+<div id="portfolio">
+    <div class="container">
+          <h1 class="sub-title">My Work</h1>
+          <div class="work-list">
+
+            <div class="work">
+                <img src="images/work-1.png">
+                <div class="layer">
+                    <h3>Project Title_1</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam scelerisque aliquam odio et faucibus. Nulla rhoncus feugiat eros quis consectetur.</p>
+                    <a href="">
+                        <i class="fa-solid fa-up-right-from-square"></i>
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="work">
+                <img src="images/work-2.png">
+                <div class="layer">
+                    <h3>Project Title_2</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam scelerisque aliquam odio et faucibus. Nulla rhoncus feugiat eros quis consectetur.</p>
+                    <a href="">
+                        <i class="fa-solid fa-up-right-from-square"></i>
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="work">
+                <img src="images/work-3.png">
+                <div class="layer">
+                    <h3>Project Title_3</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam scelerisque aliquam odio et faucibus. Nulla rhoncus feugiat eros quis consectetur.</p>
+                    <a href="">
+                        <i class="fa-solid fa-up-right-from-square"></i>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+        <a href="" class="btn">See More</a>
+
+    </div>
+</div>
+
+<!-- --------------------------------contact section------------------------------------- -->
+<div id="contact">
+    <div class="container">
+       <div class="row">
+        <div class="contact-col-1">
+            <h1 class="sub-title">Contact Me</h1>
+            <p> <i class="fa-solid fa-paper-plane"></i> Netshiavha@gmail.com</p>
+            <p> <i class="fa-solid fa-phone"></i> 082 611 500</p>
+            <div class="social-links">
+                <a href=""><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+
+            <a href="images/CV_frank.pdf" download class="btn btn2">Download CV</a>
+        </div>
+
+        <div class="contact-col-2">
+            <form name="submit-to-google-sheet">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea rows="8" name="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn btn2">Send Message</button>
+            </form>
+            <span id="msg"></span>
+        </div>
+       </div>
+        </div>
+
+
+    </div>
+
+
+
+<script>
+    var tablinks=document.getElementsByClassName("tab-links");
+    var tabcontents=document.getElementsByClassName("tab-contents");
+   function opentab(tabname){
+       for(tablink of tablinks){
+           tablink.classList.remove("active-links");
+       }
+       for(tabcontent of tabcontents){
+           tabcontent.classList.remove("active-tab");
+       }
+       document.getElementById(tabname).classList.add("active-tab");
+       event.currentTarget.classList.add("active-links");
+   }
+
+</Script>
+
+
+<script>
+    var MenuItem=document.getElementById("MenuItems");
+   
+    function openMenu(){
+        MenuItem.style.right="0px";
+    }
+    function closeMenu(){
+        MenuItem.style.right="-200px";
+    }
+</script>
+
+<script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbyHC0WKQGi_GkSTSPJ4rOAbMhz2MjcFMh74aLaX01IFxT3hQUbl1HmQKaP4aQxqE27v/exec'
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg");
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = "Message sent successfully";
+        setTimeout(function(){
+            msg.innerHTML = "";
+        },5000);
+        form.reset();
+      })
+      .catch(error => console.error('Error!', error.message))
+  })
+</script>
+
+
+
+</body>
+</html>
